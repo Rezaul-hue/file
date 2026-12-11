@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>অ্যাপ ডাউনলোড সেন্টার</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 450px;
+            padding: 25px 20px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        h1 {
+            font-size: 22px;
+            color: #0d6efd;
+            margin-bottom: 8px;
+        }
+        p.subtitle {
+            font-size: 14px;
+            color: #606770;
+            margin-bottom: 24px;
+        }
+        .app-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .download-btn {
+            display: block;
+            width: 100%;
+            padding: 14px 18px;
+            background-color: #0d6efd;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .download-btn:hover {
+            background-color: #0b5ed7;
+        }
+        .download-btn:active {
+            transform: scale(0.98);
+        }
+        .note {
+            margin-top: 22px;
+            font-size: 12px;
+            color: #6c757d;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 8px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>অ্যান্ড্রয়েড অ্যাপ ডাউনলোড</h1>
+        <p class="subtitle">পছন্দের অ্যাপটি ডাউনলোড করতে নিচের বাটনে ক্লিক করুন</p>
+
+        <div class="app-list">
+            <a href="Daily%20Expense%20Online.apk" download class
